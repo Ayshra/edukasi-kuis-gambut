@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edukasi & Kuis Gambut Sabangau — H243600328</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="badge">NIM H243600328 • Konsep Digit 8: Kuis & Edukasi Gambut</p>
+    <h1>Kenali Risiko Kebakaran Lahan Gambut</h1>
+    <p class="subtitle">Materi penyuluhan warga desa berbasis data pengamatan harian Sabangau (192 hari)</p>
+  </header>
+
+  <main class="container">
+    <!-- W1–W3: Data, Imputasi & Evaluasi -->
+    <section id="data-imputasi" class="card">
+      <h2>1. Data Sensor, Imputasi & Akurasi (W1–W3)</h2>
+      <div id="eval-summary" class="grid-2"></div>
+      <canvas id="wtChart" height="110"></canvas>
+      <div class="table-wrap">
+        <table id="data-table"></table>
+      </div>
+    </section>
+
+    <!-- W4–W5: Proyeksi h=4 & Klasifikasi Risiko -->
+    <section id="risiko" class="card">
+      <h2>2. Proyeksi 4 Langkah (h=4) & Kelas Risiko (W4–W5)</h2>
+      <div id="projection-box"></div>
+      <div id="risk-rules"></div>
+    </section>
+
+    <!-- Konsep Digit 8: Materi Edukasi & Kuis Interaktif -->
+    <section id="edukasi-kuis" class="card">
+      <h2>3. Panduan Warga & Kuis Interaktif</h2>
+      <div id="edu-cards" class="grid-2"></div>
+      <div id="quiz-box"></div>
+    </section>
+
+    <!-- W6: Metodologi & Keterbatasan -->
+    <section id="metodologi" class="card">
+      <h2>4. Metodologi dan Keterbatasan (W6)</h2>
+      <div id="methodology-text"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
